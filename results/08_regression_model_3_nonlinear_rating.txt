@@ -1,0 +1,48 @@
+Regression Model 3: price ~ rating + rating_sq + log_reviews
+============================================================
+
+Observations: 904
+R-squared: 0.0136
+Adj. R-squared: 0.0103
+AIC: 7496.8367
+BIC: 7516.0640
+
+Coefficients:
+  Intercept            coef= 29.471425  std err= 10.671385  p-value= 0.005750
+  rating               coef=-5.116470  std err= 5.806798  p-value= 0.378254
+  rating_sq            coef= 1.161304  std err= 0.791676  p-value= 0.142405
+  log_reviews          coef=-0.094984  std err= 0.166946  p-value= 0.569390
+
+Interpretation notes:
+  - A positive coefficient means the variable is associated with higher price.
+  - A statistically small p-value suggests the coefficient is unlikely to be zero.
+
+Full statsmodels summary:
+--------------------------------------------------------------------------------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  price   R-squared:                       0.014
+Model:                            OLS   Adj. R-squared:                  0.010
+Method:                 Least Squares   F-statistic:                     3.526
+Date:                Sun, 10 May 2026   Prob (F-statistic):             0.0146
+Time:                        19:42:10   Log-Likelihood:                -3744.4
+No. Observations:                 904   AIC:                             7497.
+Df Residuals:                     900   BIC:                             7516.
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+===============================================================================
+                  coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------
+Intercept      29.4714     10.671      2.762      0.006       8.556      50.387
+rating         -5.1165      5.807     -0.881      0.378     -16.498       6.265
+rating_sq       1.1613      0.792      1.467      0.142      -0.390       2.713
+log_reviews    -0.0950      0.167     -0.569      0.569      -0.422       0.232
+==============================================================================
+Omnibus:                       70.352   Durbin-Watson:                   1.626
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               86.230
+Skew:                           0.756   Prob(JB):                     1.89e-19
+Kurtosis:                       2.950   Cond. No.                         443.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

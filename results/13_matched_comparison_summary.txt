@@ -1,0 +1,12 @@
+Matched Comparison on Similar Review Volume
+===========================================
+
+Number of matched pairs: 901
+Share of pairs where rating and price move in the same direction: 0.4473
+Average price difference: 4.4927
+Average rating difference: -0.0625
+
+Source-wise matched comparison summary:
+source
+Amazon      0.567460
+Flipkart    0.400616

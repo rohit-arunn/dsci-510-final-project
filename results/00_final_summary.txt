@@ -1,0 +1,31 @@
+Final Analysis Summary
+======================
+
+Final cleaned rows used in analysis: 904
+
+Key data shapes:
+  Amazon/Flipkart combined dataset columns: title, price, rating, number_of_reviews, source, log_reviews, log_price, rating_sq, interaction
+
+Model highlights:
+  Model 1 R-squared: 0.0112
+  Model 2 R-squared: 0.0170
+  Model 3 R-squared: 0.0136
+  Model 4 (source control) R-squared: 0.0503
+
+Saved files:
+  - 01_basic_exploration.txt
+  - 02_price_vs_rating.png
+  - 03_price_vs_reviews.png
+  - 04_price_vs_log_reviews.png
+  - 05_price_vs_rating_trend.png
+  - 06_regression_model_1_price_rating_reviews.txt
+  - 07_regression_model_2_interaction.txt
+  - 08_regression_model_3_nonlinear_rating.txt
+  - 09_quantile_regression_median.txt
+  - 10_source_summary.txt
+  - 11_price_by_source_boxplot.png
+  - 12_regression_model_4_source_control.txt
+  - 13_matched_comparison_summary.txt
+  - 14_matched_comparison_scatter.png
+  - analysis.ipynb
+  - final_report.docx

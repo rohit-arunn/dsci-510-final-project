@@ -1,0 +1,27 @@
+Quantile Regression (Median / q=0.5)
+=======================================
+
+Observations: 904
+
+Coefficients:
+  Intercept            coef= 17.503140  p-value= 0.001838
+  rating               coef= 1.946812  p-value= 0.162108
+  log_reviews          coef=-0.075873  p-value= 0.709042
+
+Full statsmodels summary:
+--------------------------------------------------------------------------------
+                         QuantReg Regression Results                          
+==============================================================================
+Dep. Variable:                  price   Pseudo R-squared:             0.002086
+Model:                       QuantReg   Bandwidth:                       7.807
+Method:                 Least Squares   Sparsity:                        39.37
+Date:                Sun, 10 May 2026   No. Observations:                  904
+Time:                        19:42:10   Df Residuals:                      901
+                                        Df Model:                            2
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+Intercept      17.5031      5.602      3.124      0.002       6.509      28.498
+rating          1.9468      1.391      1.399      0.162      -0.784       4.678
+log_reviews    -0.0759      0.203     -0.373      0.709      -0.475       0.323
+===============================================================================

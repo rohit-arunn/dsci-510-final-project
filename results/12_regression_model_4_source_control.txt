@@ -1,0 +1,48 @@
+Regression Model 4: price ~ rating + log_reviews + C(source)
+============================================================
+
+Observations: 904
+R-squared: 0.0503
+Adj. R-squared: 0.0472
+AIC: 7462.4996
+BIC: 7481.7269
+
+Coefficients:
+  Intercept            coef= 33.685167  std err= 5.130855  p-value= 0.000000
+  C(source)[T.Flipkart] coef=-7.699237  std err= 1.234880  p-value= 0.000000
+  rating               coef=-0.174007  std err= 1.183042  p-value= 0.883065
+  log_reviews          coef=-0.051380  std err= 0.155296  p-value= 0.740754
+
+Interpretation notes:
+  - A positive coefficient means the variable is associated with higher price.
+  - A statistically small p-value suggests the coefficient is unlikely to be zero.
+
+Full statsmodels summary:
+--------------------------------------------------------------------------------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                  price   R-squared:                       0.050
+Model:                            OLS   Adj. R-squared:                  0.047
+Method:                 Least Squares   F-statistic:                     15.71
+Date:                Sun, 10 May 2026   Prob (F-statistic):           5.76e-10
+Time:                        19:42:10   Log-Likelihood:                -3727.2
+No. Observations:                 904   AIC:                             7462.
+Df Residuals:                     900   BIC:                             7482.
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+Intercept                33.6852      5.131      6.565      0.000      23.629      43.741
+C(source)[T.Flipkart]    -7.6992      1.235     -6.235      0.000     -10.120      -5.279
+rating                   -0.1740      1.183     -0.147      0.883      -2.493       2.145
+log_reviews              -0.0514      0.155     -0.331      0.741      -0.356       0.253
+==============================================================================
+Omnibus:                       77.525   Durbin-Watson:                   1.664
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               97.086
+Skew:                           0.803   Prob(JB):                     8.28e-22
+Kurtosis:                       2.986   Cond. No.                         94.3
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

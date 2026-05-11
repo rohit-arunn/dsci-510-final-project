@@ -1,0 +1,32 @@
+Basic Dataset Exploration
+==========================
+
+Rows: 904
+Columns: title, price, rating, number_of_reviews, source, log_reviews, log_price, rating_sq, interaction
+
+Missing values:
+title                0
+price                0
+rating               0
+number_of_reviews    0
+source               0
+log_reviews          0
+log_price            0
+rating_sq            0
+interaction          0
+
+Descriptive statistics:
+            price      rating  number_of_reviews  log_reviews
+count  904.000000  904.000000       9.040000e+02   904.000000
+mean    27.105908    3.981416       3.847394e+04     6.987581
+std     15.340469    0.473773       1.405296e+05     3.243043
+min      2.151199    1.000000       0.000000e+00     0.000000
+25%     14.738783    3.700000       1.160000e+02     4.762063
+50%     24.572833    4.000000       1.317000e+03     7.183870
+75%     36.865396    4.300000       1.114100e+04     9.318477
+max     69.990000    5.000000       1.299042e+06    14.077138
+
+Source counts:
+source
+Flipkart    649
+Amazon      255

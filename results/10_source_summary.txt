@@ -1,0 +1,6 @@
+Source-Level Summary
+=====================
+
+  source  count  mean_price  median_price  mean_rating  median_rating  mean_reviews  median_reviews
+  Amazon    255   32.584275     29.990000     4.338039            4.4   6391.580392          1100.0
+Flipkart    649   24.953391     24.253227     3.841294            3.9  51079.485362          1507.0
